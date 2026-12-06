@@ -213,15 +213,14 @@ main a:focus-visible,
 
 .page .resume-date .text-primary {
   font: 600 .75rem/1.45 var(--mono);
-  letter-spacing: .1em;
+  letter-spacing: .06em;
   text-transform: uppercase;
-  white-space: nowrap;
 }
 
 @container page (min-width: 40rem) {
   .page .resume-item {
     display: grid !important;
-    grid-template-columns: 11rem minmax(0, 1fr);
+    grid-template-columns: 14rem minmax(0, 1fr);
   }
 
   .page .resume-date {
