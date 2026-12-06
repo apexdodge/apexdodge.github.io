@@ -84,3 +84,4 @@ bluth_page_subtitle:
   * [Gray Matters: A Biography of Brain Surgery](https://amzn.to/4wADUHQ)
   * [Four Thousand Weeks: Time Management for Mortals](https://amzn.to/4h9nq2z)
   * ♥️ [The Fish That Ate The Whale: The Life and Times of America's Banana King](https://amzn.to/4Abss7m)
+  * [Empire of Pain: The Secret History of the Sackler Dynasty](https://link.amazon/B01matj18)
