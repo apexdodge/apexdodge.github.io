@@ -1,88 +1,162 @@
 ---
-title: Skills
-layout: page
+title: Expertise
+layout: default
+description: "Zack Schwartz on software architecture, engineering leadership, applied AI, and building and operating SaaS businesses."
+stylesheet: /css/expertise.css
 ---
-<div class="subheading mb-12">Programming Languages &amp; Frameworks</div>
-<ul class="fa-ul mb-0">
-  <li>
-    <i class="fa-li fa fa-check"></i>
-    C# / .NET / Raytha</li>
-  <li>
-    <i class="fa-li fa fa-check"></i>
-    Python / Flask</li>
-  <li>
-    <i class="fa-li fa fa-check"></i>
-    JavaScript / Hotwired</li>
-  <li>
-    <i class="fa-li fa fa-check"></i>
-    PHP</li>
-  <li>
-    <i class="fa-li fa fa-check"></i>
-    HTML / CSS / JS / Bootstrap</li>
-</ul>
+<main class="expertise" id="expertise" tabindex="-1">
+  <div class="expertise-shell">
+    <header class="expertise-hero">
+      <p class="expertise-label expertise-rule">Expertise</p>
+      <div class="expertise-hero-grid">
+        <div>
+          <h1>
+            <span>I build software.</span>
+            <span>I build teams.</span>
+            <em>I build businesses.</em>
+          </h1>
+          <p class="expertise-lead">I write production code, set engineering direction, and build the teams and operating systems that let software businesses grow. I work on the architecture, the economics, and the practical question of how AI changes what we can build.</p>
+          <a class="expertise-link" href="#selected-work">See selected work <span aria-hidden="true">&darr;</span></a>
+        </div>
+        <svg class="expertise-diagram" viewBox="0 0 360 254" aria-hidden="true" focusable="false">
+          <defs>
+            <pattern id="expertise-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+              <path d="M18 0H0V18" fill="none" stroke="#d7e0e9"/>
+            </pattern>
+          </defs>
+          <rect x="9" y="9" width="342" height="234" fill="url(#expertise-grid)"/>
+          <path d="M9 33V9h24m294 0h24v24m0 186v24h-24m-294 0H9v-24" fill="none" stroke="#8ba6bf"/>
+          <g fill="none" stroke-width="1.25">
+            <circle cx="180" cy="112" r="63" stroke="#577797"/>
+            <circle cx="145" cy="158" r="63" stroke="#577797"/>
+            <circle cx="215" cy="158" r="63" stroke="#577797"/>
+            <path d="M180 78v65m-83 47 83-47 83 47" stroke="#8ba6bf" stroke-dasharray="3 4"/>
+          </g>
+          <g fill="#004085">
+            <circle cx="180" cy="78" r="3"/>
+            <circle cx="97" cy="190" r="3"/>
+            <circle cx="263" cy="190" r="3"/>
+            <circle cx="180" cy="143" r="5"/>
+          </g>
+          <g fill="#344b62" stroke="#edf2f7" stroke-width="4" stroke-linejoin="round" paint-order="stroke"
+             font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.1">
+            <text x="180" y="66" text-anchor="middle">ENGINEERING</text>
+            <text x="87" y="208" text-anchor="middle">BUSINESS</text>
+            <text x="269" y="208" text-anchor="middle">APPLIED AI</text>
+          </g>
+        </svg>
+      </div>
+    </header>
 
+    <section class="expertise-section" aria-labelledby="expertise-areas">
+      <h2 class="expertise-section-title" id="expertise-areas">Areas of expertise</h2>
+      <div class="expertise-focus">
+        <article class="expertise-ai">
+          <div>
+            <p class="expertise-label"><span aria-hidden="true">01 / </span>Applied AI</p>
+            <h3>Artificial intelligence &amp; agentic systems</h3>
+            <p>I build agents that can use tools and carry work across sessions. The hard parts are deciding what an agent should do on its own, where it needs human approval, and whether the model is worth the cost of running it.</p>
+            <p><strong>In development:</strong> Multi-agent delegation, retrieval from internal knowledge bases, model integrations that can switch providers, and engineering workflows that automate routine work and keep human review.</p>
+          </div>
+          <div class="expertise-fieldnote">
+            <p class="expertise-label">Built &amp; deployed</p>
+            <h4>Hermes Agent on Railway</h4>
+            <p>I deployed Hermes Agent from scratch, connected it to Azure OpenAI, and set it up for remote use from mobile and desktop clients.</p>
+          </div>
+        </article>
 
-<div class="subheading mb-12">Databases / Cache / Search</div>
-  <ul class="fa-ul mb-0">
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      SQL Server</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      MySQL / Postgres</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      MongoDb</li>
-    <li><i class="fa-li fa fa-check"></i>Azure Table Storage / Azure Search</li>
-    <li><i class="fa-li fa fa-check"></i>Redis Cache</li>
-  </ul>
+        <article class="expertise-architecture">
+          <p class="expertise-label"><span aria-hidden="true">02 / </span>Hands-on engineering</p>
+          <h3>Software architecture &amp; engineering</h3>
+          <p>I still write and ship production C# and .NET code. I design multi-tenant SaaS systems, API-first products, and modular applications that can change without a rewrite.</p>
+          <p>That means getting the details right: relational data models, asynchronous jobs, enterprise integrations, and the performance of systems people already depend on. Raytha, API2PDF, and NOVA are three different examples.</p>
+        </article>
 
-<div class="subheading mb-12">Tools &amp; Platforms</div>
-  <ul class="fa-ul mb-0">
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Azure / AWS / Google Cloud | Heroku / Vultr / Cloudflare</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Docker / Kubernetes</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-        Stripe / Braintree / Paypal</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Github</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Airtable / Salesforce</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Zendesk / Intercom.io</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Xero</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Slack</li>
-        <li>
-      <i class="fa-li fa fa-check"></i>
-      Monday.com / Basecamp</li>
-  </ul>
+        <article class="expertise-leadership">
+          <p class="expertise-label"><span aria-hidden="true">03 / </span>Technical direction</p>
+          <h3>Engineering leadership &amp; strategy</h3>
+          <p>At OpenWater and Advanced Solutions International, I've led distributed teams, hired and developed engineers, and set technical direction for software products.</p>
+          <p>I stay close to architectural decisions and release practices while deciding where engineering investment will make the biggest difference to the business.</p>
+        </article>
+      </div>
 
-<div class="subheading mb-12">Business</div>
-  <ul class="fa-ul mb-0">
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Hiring / Managing Remote Staff </li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Building SaaS Customer Service Teams</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Inbound Marketing Strategy</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Sales (Sandler)</li>
-    <li>
-      <i class="fa-li fa fa-check"></i>
-      Accrual Accounting </li>
-  </ul>
+      <div class="expertise-disciplines">
+        <article>
+          <p class="expertise-label"><span aria-hidden="true">04 / </span>Infrastructure</p>
+          <h3>Cloud infrastructure &amp; platform engineering</h3>
+          <p>I design and operate the infrastructure that gets software into production: container deployments, private networking, CI/CD, and monitoring. I consolidate and migrate systems with an eye on reliability, access, and what they cost to run.</p>
+        </article>
+        <article>
+          <p class="expertise-label"><span aria-hidden="true">05 / </span>Commercial operations</p>
+          <h3>SaaS entrepreneurship &amp; business management</h3>
+          <p>API2PDF, Raytha, and OpenWater have given me different views of the work that follows shipping software: positioning, pricing, billing, acquiring customers, and building support teams. I use unit economics to decide what to build, buy, or leave alone.</p>
+        </article>
+        <article>
+          <p class="expertise-label"><span aria-hidden="true">06 / </span>Operating models</p>
+          <h3>Business systems &amp; operational transformation</h3>
+          <p>I trace delays back to the handoff or bottleneck that causes them, then change the process and build the software to support it. At Hampton Homecare, I helped separate front- and back-office work and wrote NOVA to support the new operating model.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="expertise-section expertise-work" id="selected-work" aria-labelledby="expertise-work-title">
+      <h2 class="expertise-section-title" id="expertise-work-title">Expertise in Practice</h2>
+      <div class="expertise-work-list">
+        <article>
+          <div>
+            <p class="expertise-label">Founder &amp; creator</p>
+            <h3><a href="https://raytha.com/">Raytha <span aria-hidden="true">&nearr;</span></a></h3>
+          </div>
+          <p>I created Raytha, an open-source .NET content management system built to be extended.</p>
+        </article>
+        <article>
+          <div>
+            <p class="expertise-label">Co-founder</p>
+            <h3><a href="https://www.api2pdf.com/">API2PDF <span aria-hidden="true">&nearr;</span></a></h3>
+          </div>
+          <p>I co-founded an API-first SaaS business that lets developers generate and combine PDFs without managing the rendering infrastructure.</p>
+        </article>
+        <article>
+          <div>
+            <p class="expertise-label">General manager</p>
+            <h3><a href="https://openwater.com/">OpenWater <span aria-hidden="true">&nearr;</span></a></h3>
+          </div>
+          <p>I helped turn a software consultancy into an enterprise SaaS company for awards and judging. My role expanded from development into operations and customer service.</p>
+        </article>
+        <article>
+          <div>
+            <p class="expertise-label">Consultant &amp; creator</p>
+            <h3>NOVA</h3>
+          </div>
+          <p>I built a custom .NET platform for Hampton Homecare, a healthcare equipment business, to support how its front and back offices share work.</p>
+        </article>
+        <article>
+          <div>
+            <p class="expertise-label">VP of Engineering, Strategic Products</p>
+            <h3><a href="https://www.advsol.com/">ASI <span aria-hidden="true">&nearr;</span></a></h3>
+          </div>
+          <p>I oversee engineering across a software portfolio that includes OpenWater and CSI PowerSuite, with a focus on modernization, shared infrastructure, and engineering practices.</p>
+        </article>
+      </div>
+      <a class="expertise-link" href="/experience">View career history <span aria-hidden="true">&rarr;</span></a>
+    </section>
+
+    <section class="expertise-section expertise-tools" aria-labelledby="expertise-tools-title">
+      <h2 id="expertise-tools-title">Tools I work with</h2>
+      <dl>
+        <div>
+          <dt class="expertise-label">Engineering</dt>
+          <dd>C#, .NET, PostgreSQL, SQL Server, REST APIs, Git</dd>
+        </div>
+        <div>
+          <dt class="expertise-label">Infrastructure</dt>
+          <dd>Azure, Railway, Docker, Cloudflare, Linux, Tailscale</dd>
+        </div>
+        <div>
+          <dt class="expertise-label">Artificial intelligence</dt>
+          <dd>Azure OpenAI, Microsoft Foundry, Hermes Agent, MCP, Cursor, OpenCode</dd>
+        </div>
+      </dl>
+    </section>
+  </div>
+</main>
