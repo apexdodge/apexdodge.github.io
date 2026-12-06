@@ -3,30 +3,17 @@
 
 <head>
 
-  {% if page.path == 'skills.html' %}
-  {% assign is_expertise = true %}
-  {% endif %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="description" content="{{ page.description | default: '' | escape }}">
-  <meta name="author" content="">
+  <meta name="author" content="Zack Schwartz">
 
   <title>{{ page.title }}</title>
 
-  <!-- Bootstrap core CSS -->
   <link href="/vendor/bootstrap/css/bootstrap.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
-  {% if is_expertise %}
   <link href="https://fonts.googleapis.com/css?family=Muli:400,800&amp;display=swap" rel="stylesheet">
-  {% else %}
-  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
-  <link href="/vendor/fontawesome-free/css/all.css" rel="stylesheet">
-  {% endif %}
-
-  <!-- Custom styles for this template -->
   <link href="/css/resume.css" rel="stylesheet">
+  <link href="/css/site.css" rel="stylesheet">
   {% if page.stylesheet %}
   <link href="{{ page.stylesheet | relative_url }}" rel="stylesheet">
   {% endif %}
@@ -35,11 +22,11 @@
 
 <body id="page-top">
 
-  {% if is_expertise %}
-  <a class="expertise-skip" href="#expertise">Skip to content</a>
-  {% endif %}
+  {% assign section = page.path %}
+  {% if page.layout == 'post' %}{% assign section = 'posts/index.html' %}{% endif %}
+  <a class="skip-link" href="#content">Skip to content</a>
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav" aria-label="Main">
-    <a class="navbar-brand js-scroll-trigger" href="/" aria-label="Zack Schwartz home">
+    <a class="navbar-brand" href="/" aria-label="Zack Schwartz home">
       <span class="d-block d-lg-none">Zack Schwartz</span>
       <span class="d-none d-lg-block">
         <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="/img/self5-sidebar.webp" width="294" height="320" alt="" loading="lazy" decoding="async">
@@ -51,26 +38,26 @@
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav">
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="/">About</a>
+          <a class="nav-link" href="/"{% if section == 'index.html' %} aria-current="page"{% endif %}>About</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="/experience">Experience</a>
+          <a class="nav-link" href="/experience"{% if section == 'experience.html' %} aria-current="page"{% endif %}>Experience</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="/education">Education</a>
+          <a class="nav-link" href="/education"{% if section == 'education.html' %} aria-current="page"{% endif %}>Education</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="/skills"{% if is_expertise %} aria-current="page"{% endif %}>Expertise</a>
+          <a class="nav-link" href="/skills"{% if section == 'skills.html' %} aria-current="page"{% endif %}>Expertise</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="/consulting">Software Development Services</a>
+          <a class="nav-link" href="/consulting"{% if section == 'consulting.html' %} aria-current="page"{% endif %}>Consulting</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="/recommended-reading">Recommended Reading</a>
+          <a class="nav-link" href="/recommended-reading"{% if section == 'recommended-reading.md' %} aria-current="page"{% endif %}>Recommended Reading</a>
         </li>
         <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="/posts/">Essays</a>
-          </li>
+          <a class="nav-link" href="/posts/"{% if section == 'posts/index.html' %} aria-current="page"{% endif %}>Essays</a>
+        </li>
       </ul>
     </div>
   </nav>
@@ -79,13 +66,8 @@
     {{ content }}
   </div>
 
-  <!-- Bootstrap core JavaScript -->
-  <script src="/vendor/jquery/jquery.js"{% if is_expertise %} defer{% endif %}></script>
-  <script src="/vendor/bootstrap/js/bootstrap.bundle.js"{% if is_expertise %} defer{% endif %}></script>
-  {% unless is_expertise %}
-  <script src="/vendor/jquery-easing/jquery.easing.js"></script>
-  <script src="/js/resume.js"></script>
-  {% endunless %}
+  <script src="/vendor/jquery/jquery.js" defer></script>
+  <script src="/vendor/bootstrap/js/bootstrap.bundle.js" defer></script>
 
 </body>
 

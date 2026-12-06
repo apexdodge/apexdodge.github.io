@@ -1,11 +1,14 @@
 ---
 layout: default
-title: Recommended Readings
 ---
-<section class="resume-section p-3 p-lg-5 d-flex align-items-center">
-    <div class="w-100">
-      <h2 class="mb-0">{{ page.title }}</span>
-      </h2>
+<main class="page" id="content" tabindex="-1">
+  <div class="page-shell">
+    <header>
+      <p class="label label-rule">{{ page.label | default: page.title }}</p>
+      <h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+    </header>
+    <div class="page-body{% if page.body_class %} {{ page.body_class }}{% endif %}">
       {{ content }}
     </div>
-</section>
+  </div>
+</main>

@@ -1,71 +1,11 @@
-:root {
-  --expertise-blue: #004085;
-}
-
-.expertise-skip {
-  position: fixed;
-  top: .75rem;
-  left: .75rem;
-  z-index: 1040;
-  padding: .65rem 1rem;
-  transform: translateY(calc(-100% - 1rem));
-  background: #fff;
-  color: var(--expertise-blue);
-}
-
-.expertise-skip:focus {
-  transform: none;
-}
-
-#sideNav .navbar-nav .nav-link {
-  color: #e2edf9;
-}
-
-#sideNav .navbar-nav .nav-link:hover,
-#sideNav .navbar-nav .nav-link:focus,
-#sideNav .navbar-nav .nav-link[aria-current="page"] {
-  color: #fff;
-  text-decoration: underline;
-  text-underline-offset: .3em;
-}
-
-#sideNav a:focus-visible,
-#sideNav button:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: 3px;
-}
-
 .expertise {
-  --ink: #14283c;
-  --copy: #3e5061;
-  --rule: #a7b9c9;
-  --paper: #f7f8f6;
-  --display: system-ui, -apple-system, "Segoe UI", sans-serif;
   container: expertise / inline-size;
-  background: var(--paper);
-  color: var(--copy);
-  line-height: 1.65;
 }
 
 .expertise-shell {
   max-width: 80rem;
   margin-inline: auto;
   padding: clamp(2.5rem, 6cqi, 5.5rem) clamp(1.25rem, 5.5cqi, 4.5rem) 4rem;
-}
-
-.expertise h1,
-.expertise h2,
-.expertise h3,
-.expertise h4 {
-  color: var(--ink);
-  font-family: var(--display);
-  text-transform: none;
-  text-wrap: balance;
-}
-
-.expertise :is(h2, h3, h4) {
-  line-height: 1.12;
-  letter-spacing: -.035em;
 }
 
 .expertise h3 {
@@ -79,34 +19,6 @@
 
 .expertise [id] {
   scroll-margin-top: 5rem;
-}
-
-.expertise a:focus-visible,
-.expertise-skip:focus-visible {
-  outline: 2px solid var(--expertise-blue);
-  outline-offset: 4px;
-}
-
-.expertise .expertise-label {
-  margin-bottom: .75rem;
-  color: var(--expertise-blue);
-  font: 600 .75rem/1.45 ui-monospace, "SFMono-Regular", Consolas, monospace;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-}
-
-.expertise .expertise-rule {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: clamp(1.5rem, 4cqi, 3.25rem);
-}
-
-.expertise-rule::after {
-  flex: 1;
-  height: 1px;
-  background: var(--rule);
-  content: "";
 }
 
 .expertise-hero-grid {
@@ -128,7 +40,7 @@
 }
 
 .expertise h1 em {
-  color: var(--expertise-blue);
+  color: var(--blue);
   font-family: Georgia, serif;
   font-weight: 400;
   letter-spacing: -.055em;
@@ -140,29 +52,15 @@
   font-size: clamp(1rem, 2cqi, 1.17rem);
 }
 
-.expertise-link {
-  display: inline-flex;
-  align-items: center;
-  gap: .55rem;
-  min-height: 2.75rem;
-  color: var(--expertise-blue);
-  font-weight: 800;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: .25em;
-}
-
-.expertise-link span,
 .expertise-work h3 a span {
   transition: transform 160ms ease-out;
 }
 
-.expertise-link:is(:hover, :focus-visible) span,
 .expertise-work h3 a:is(:hover, :focus-visible) span {
   transform: translateX(3px);
 }
 
-.expertise-hero .expertise-link:is(:hover, :focus-visible) span {
+.expertise-hero .arrow-link:is(:hover, :focus-visible) span {
   transform: translateY(3px);
 }
 
@@ -209,7 +107,7 @@
   font-size: clamp(1.85rem, 4.7cqi, 3.3rem);
 }
 
-.expertise-feature .expertise-label {
+.expertise-feature .label {
   color: #add4fc;
 }
 
@@ -279,12 +177,12 @@
   margin: 0;
 }
 
-.expertise-work .expertise-label {
+.expertise-work .label {
   margin-bottom: .3rem;
 }
 
 .expertise-work h3 a {
-  color: var(--expertise-blue);
+  color: var(--blue);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .16em;
@@ -295,14 +193,14 @@
   font-size: .65em;
 }
 
-.expertise-work > .expertise-link {
+.expertise-work > .arrow-link {
   margin-top: 1rem;
 }
 
 .expertise-tools {
   padding: clamp(1.15rem, 3cqi, 2rem);
   background: #edf2f7;
-  border-left: 3px solid var(--expertise-blue);
+  border-left: 3px solid var(--blue);
 }
 
 .expertise-tools h2 {
@@ -316,7 +214,7 @@
   margin: 0;
 }
 
-.expertise-tools .expertise-label {
+.expertise-tools .label {
   margin-bottom: .25rem;
 }
 
@@ -368,7 +266,6 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .expertise-link span,
   .expertise-work h3 a span {
     transition: none;
   }

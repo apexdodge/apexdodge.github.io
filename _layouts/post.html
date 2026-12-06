@@ -1,13 +1,15 @@
 ---
 layout: default
 ---
-
-<section class="resume-section p-3 p-lg-5 d-flex align-items-center">
-    <div class="w-100">
-      <h2 class="mb-0">{{ page.title }}</span>
-      </h2>
-      <div class="subheading mb-5">{{ page.date | date_to_string }}
-      </div>
+<main class="page" id="content" tabindex="-1">
+  <article class="page-shell">
+    <header>
+      <p class="label label-rule"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %Y" }}</time></p>
+      <h1 class="page-title">{{ page.title }}</h1>
+    </header>
+    <div class="post-body">
       {{ content }}
     </div>
-</section>
+    <p class="mt-5 mb-0"><a class="arrow-link" href="/posts/"><span aria-hidden="true">&larr;</span> All essays</a></p>
+  </article>
+</main>

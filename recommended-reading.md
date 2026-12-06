@@ -4,6 +4,10 @@ title: Recommended Readings
 date: 2015-07-05T07:49:24-04:00
 author: zackschwartz
 layout: page
+heading: Recommended reading
+label: Reading
+body_class: reading-list
+description: "Books Zack Schwartz recommends, mostly business, history, and leadership."
 guid: http://www.zackschwartz.com/?page_id=461
 bluth_page_hide_title:
   - 'off'
