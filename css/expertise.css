@@ -189,36 +189,28 @@
   gap: .9rem;
 }
 
-.expertise-ai,
-.expertise-architecture,
-.expertise-leadership {
+.expertise-feature,
+.expertise-leadership,
+.expertise-ai {
   padding: clamp(1.25rem, 3.5cqi, 2.75rem);
   border-radius: .45rem;
 }
 
-.expertise-ai {
+.expertise-feature {
   display: grid;
   gap: clamp(1.5rem, 4cqi, 3.1rem);
   background: #0c2847;
   color: #e0eaf4;
 }
 
-.expertise-ai h3,
-.expertise-ai h4 {
-  color: #fff;
-}
-
-.expertise-ai h3 {
+.expertise-feature h3 {
   max-width: 18ch;
+  color: #fff;
   font-size: clamp(1.85rem, 4.7cqi, 3.3rem);
 }
 
-.expertise-ai .expertise-label {
+.expertise-feature .expertise-label {
   color: #add4fc;
-}
-
-.expertise-ai strong {
-  color: #fff;
 }
 
 .expertise-fieldnote {
@@ -228,21 +220,31 @@
   border-top: 2px solid #add4fc;
 }
 
-.expertise-fieldnote h4 {
-  margin-bottom: .65rem;
-  font-size: clamp(1.15rem, 2.6cqi, 1.5rem);
+.expertise-fieldnote ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.expertise-architecture {
+.expertise-fieldnote li {
+  padding-block: .45rem;
+  border-top: 1px solid #2a4c70;
+}
+
+.expertise-fieldnote li:first-child {
+  border-top: 0;
+}
+
+.expertise-leadership {
   background: #e7eef6;
 }
 
-.expertise-architecture h3 {
+.expertise-leadership h3 {
   max-width: 19ch;
   font-size: clamp(1.62rem, 3.85cqi, 2.65rem);
 }
 
-.expertise-leadership {
+.expertise-ai {
   border: 1px solid var(--rule);
 }
 
@@ -346,7 +348,7 @@
     grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   }
 
-  .expertise-ai {
+  .expertise-feature {
     grid-column: 1 / -1;
     grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
   }
