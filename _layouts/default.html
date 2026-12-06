@@ -12,10 +12,10 @@
 
   <link href="/vendor/bootstrap/css/bootstrap.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css?family=Muli:400,800&amp;display=swap" rel="stylesheet">
-  <link href="/css/resume.css" rel="stylesheet">
-  <link href="/css/site.css" rel="stylesheet">
+  <link href="/css/resume.css?v={{ site.time | date: '%s' }}" rel="stylesheet">
+  <link href="/css/site.css?v={{ site.time | date: '%s' }}" rel="stylesheet">
   {% if page.stylesheet %}
-  <link href="{{ page.stylesheet | relative_url }}" rel="stylesheet">
+  <link href="{{ page.stylesheet | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">
   {% endif %}
 
 </head>
